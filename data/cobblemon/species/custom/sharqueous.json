@@ -1,0 +1,165 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 9055,
+  "name": "sharqueous",
+  "primaryType": "water",
+  "secondaryType": "steel",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 700,
+  "pokedex": [
+    "cobblemon.species.sharqueous.desc1",
+    "cobblemon.species.sharqueous.desc2"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "aspects": [],
+  "abilities": [
+    "heavymetal",
+    "filter",
+    "h:tideshift"
+  ],
+  "eggGroups": [
+    "water_2"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 65,
+    "defence": 25,
+    "special_attack": 35,
+    "special_defence": 60,
+    "speed": 75
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 1
+  },
+  "baseExperienceYield": 60,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 40,
+  "baseFriendship": 50,
+  "baseScale": 0.5,
+  "hitbox": {
+    "width": 3.0,
+    "height": 1.7,
+    "fixed": false
+  },
+  "behaviour": {
+    "combat": {
+      "willDefendOwner": true,
+      "willDefendSelf": true,
+      "willFlee": false
+    },
+    "herd": {
+      "maxSize": 1,
+      "toleratedLeaders": [
+        {
+          "pokemon": "sharqueous",
+          "tier": 1
+        }
+      ]
+    },
+    "resting": {
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
+    },
+    "moving": {
+      "walk": {
+        "avoidsLand": true,
+        "walkSpeed": 0.25
+      },
+      "swim": {
+        "swimSpeed": 0.8,
+        "canBreatheUnderwater": true
+      }
+    }
+  },
+  "drops": {
+    "amount": 1,
+    "entries": [
+      {
+        "item": "minecraft:iron_nugget",
+        "percentage": 50
+      },
+      {
+        "item": "cobblemon:deep_sea_tooth",
+        "percentage": 5
+      }
+    ]
+  },
+  "moves": [
+    "1:tailwhip",
+    "1:bubble",
+    "6:metalclaw",
+    "12:brutalswing",
+    "18:aquacutter",
+    "25:smartstrike",
+    "28:bulletpunch",
+    "30:dragontail",
+    "36:aquajet",
+    "42:ironhead",
+    "48:aquatail",
+    "50:shiftgear",
+    "54:doubleedge",
+    "60:heavyslam",
+    "tm:agility",
+    "tm:dive",
+    "tm:dragonclaw",
+    "tm:dragonrage",
+    "tm:eerieimpulse",
+    "tm:encore",
+    "tm:endure",
+    "tm:flipturn",
+    "tm:focusenergy",
+    "tm:frustration",
+    "tm:haze",
+    "tm:knockoff",
+    "tm:laserfocus",
+    "tm:lashout",
+    "tm:leechlife",
+    "tm:outrage",
+    "tm:payback",
+    "tm:protect",
+    "tm:psychicnoise",
+    "tm:rage",
+    "tm:raindance",
+    "tm:revenge",
+    "tm:roar",
+    "tm:scald",
+    "tm:shadowclaw",
+    "tm:spikes",
+    "tm:supercellslam",
+    "tm:surf",
+    "tm:taunt",
+    "tm:temperflare",
+    "tm:torment",
+    "tm:vacuumwave",
+    "tm:waterfall",
+    "tm:waterpulse",
+    "tm:zenheadbutt",
+    "tutor:dive",
+    "tutor:endure",
+    "tutor:flipturn",
+    "tutor:focusenergy",
+    "tutor:knockoff",
+    "tutor:laserfocus",
+    "tutor:lashout",
+    "tutor:leechlife",
+    "tutor:outrage",
+    "tutor:shadowclaw",
+    "tutor:spikes",
+    "tutor:surf",
+    "tutor:vacuumwave",
+    "tutor:waterpulse",
+    "tutor:zenheadbutt",
+    "special:holdhands"
+  ],
+  "evolutions": [
+  ]
+}

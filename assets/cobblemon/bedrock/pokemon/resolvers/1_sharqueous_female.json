@@ -1,0 +1,10 @@
+{
+  "species": "cobblemon:sharqueous",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["female"],
+      "model": "cobblemon:sharqueous_female.geo"
+    }
+  ]
+}

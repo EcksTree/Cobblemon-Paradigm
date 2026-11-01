@@ -33,7 +33,7 @@
       "weight": 44.16,
       "condition": {
         "structures": [
-          "#minecraft:village"
+          "#cobblemon:spawns/is_civilization"
         ]
       }
     }

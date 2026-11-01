@@ -1,0 +1,58 @@
+{
+  "portraitScale": 1.05,
+  "portraitTranslation": [ -0.48, -0.07, 0 ],
+  "profileScale": 0.48,
+  "profileTranslation": [ 0.01, 0.88, 0 ],
+  "animations": {},
+  "poses": {
+    "portrait": {
+      "poseTypes": [
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('sharqueous', 'water_idle')"
+      ]
+    },"surface-floating": {
+      "poseTypes": [
+        "STAND", "FLOAT"
+      ],
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": [
+        "q.bedrock('sharqueous', 'surfacewater_idle')"
+      ]
+    },
+    "floating": {
+      "poseTypes": ["FLOAT"],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "animations": [
+        "q.bedrock('sharqueous', 'water_idle')"
+      ]
+    },
+    "swimming": {
+      "poseTypes": ["SWIM"],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "animations": [
+        "q.bedrock('sharqueous', 'water_swim')"
+      ]
+    },
+    "standing": {
+        "poseTypes": [
+          "STAND",
+          "NONE"
+        ],
+        "isTouchingwater": false,
+        "animations": [
+          "q.bedrock('sharqueous', 'ground_idle')"
+        ],
+        "quirks": [
+          "q.bedrock_quirk('sharqueous', 'ground_idle_quirk')",
+          "q.bedrock_quirk('sharqueous', 'ground_idle_quirk2')",
+          "q.bedrock_quirk('sharqueous', 'ground_idle_quirk3')"
+        ]
+      }
+  }
+}
