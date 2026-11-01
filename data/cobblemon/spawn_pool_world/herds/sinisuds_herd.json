@@ -46,7 +46,7 @@
       "weight": 12.0,
       "condition": {
         "structures": [
-          "#minecraft:village"
+          "#cobblemon:spawns/is_civilization"
         ]
       },
       "herdablePokemon": [
